@@ -1,0 +1,20 @@
+RUBIK'S CUBE PRO - BUILDING THE APK
+
+Option A: GitHub (no software to install)
+1. Create a new repository on github.com.
+2. Unzip this archive and upload the CONTENTS of the RubiksCubePro folder to the repository.
+   Make sure the hidden .github folder is included. If it is not, use "Add file > Create new file",
+   name it .github/workflows/build-apk.yml and paste the contents of that file.
+3. Open the Actions tab, choose "Build APK" and run it (it also runs on each push).
+4. When it finishes, download "RubiksCubePro-apk", unzip it and you have app-debug.apk.
+
+Option B: Android Studio
+1. Unzip, then File > Open and select the RubiksCubePro folder. Let it sync.
+2. Build > Build Bundle(s) / APK(s) > Build APK(s).
+3. The file is app/build/outputs/apk/debug/app-debug.apk.
+
+Installing: copy the APK to your Android phone (Android 8 or newer), open it and allow
+installation from that source when asked.
+
+This is a debug build for your own testing. A Play Store release needs a signed release bundle
+and a newer targetSdk. "Rubik's" is a registered trademark, so check naming rights before publishing.
